@@ -1,0 +1,4 @@
+
+mcp[cli]
+pydantic
+skillbridge>=1.0.0

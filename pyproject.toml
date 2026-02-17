@@ -1,0 +1,12 @@
+[project]
+name = "virtuoso-schematic-mcp"
+version = "0.1.0"
+description = "Advanced MCP server for Cadence Virtuoso schematic interaction"
+dependencies = [
+    "mcp",
+    "skillbridge>=1.0.0"
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+virtuoso-schematic-mcp = "src.server:main"
